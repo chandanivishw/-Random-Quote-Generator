@@ -1,0 +1,78 @@
+
+ body{
+  margin-top: 5rem;
+    place-items: center;
+    font-style: oblique;
+
+  background: url('https://th.bing.com/th/id/R.12fb27ad61c0a3f79a259ffab54e5655?rik=G1F40CqRWA14SQ&riu=http%3a%2f%2fwww.freephotoediting.com%2fsamples%2fadd-to-remove-from-group%2fimages%2f054_grasslands-scenery.jpg&ehk=opSMxP%2fQ1QeEZSWK7uJhJifv66QIrRqbHpwttf6uFns%3d&risl=&pid=ImgRaw&r=0');
+  background-size: cover;
+ background-repeat: repeat-y;
+  /* color: #fff; */
+
+ }
+.container{
+    width: 18rem;
+    height: 9rem;
+    background-color:gainsboro;
+    border-radius: 8px;
+    margin-bottom: 2rem;
+    align-content: center;
+    text-align: center;
+    padding: 2rem;
+    border: 2px  solid whitesmoke;
+    box-shadow: 1px 2px 2px 2px gray;
+    color: white;
+}
+
+h1{
+    text-align: center;
+    text-shadow: 1px 2px 2px 2px orangered;
+}
+.tcolor{
+    color: azure;
+}
+button{
+border-radius: 5px;
+padding: 0.5rem;
+border: none;
+font-style: oblique;
+
+}
+#generate-btn{
+background-color: green;
+color: orange;
+font-weight: bold;
+
+}
+#copy-btn{
+background-color:orange;
+font-weight: bold;
+color: green;
+margin-left: 12px;
+
+}
+#generate-btn:hover{
+    box-shadow: 1px 2px 2px 2px green;
+}
+#copy-btn:hover{
+    box-shadow: 1px 2px 2px 2px orangered;
+}
+footer{
+    padding: 1rem;
+    margin-top: 2rem;
+    font-weight: bold;
+  
+}
+@media (max-width:429px){
+    body{
+        margin-top: 3rem;
+    }
+    h1{
+        font-size: larger;
+        margin-bottom: 2rem;
+    }
+  .container{
+    width: 10rem;
+    height: 8rem;
+  }
+}
